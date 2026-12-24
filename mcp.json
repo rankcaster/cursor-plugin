@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "rankcaster": {
+      "url": "https://platform.rankcaster.ai/api/mcp"
+    }
+  }
+}

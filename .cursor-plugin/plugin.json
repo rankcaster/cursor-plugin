@@ -1,0 +1,23 @@
+{
+  "name": "rankcaster",
+  "displayName": "RankCaster AI",
+  "version": "1.0.0",
+  "description": "Brand visibility in AI search: audit fixes, AI citations, monitoring, and content drafts.",
+  "author": {
+    "name": "RankCaster AI",
+    "email": "support@rankcaster.ai"
+  },
+  "homepage": "https://docs.rankcaster.ai/integrations/mcp?utm_source=cursor_marketplace&utm_medium=directory&utm_campaign=mcp_listing",
+  "repository": "https://github.com/rankcaster/cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ai visibility",
+    "geo",
+    "aeo",
+    "seo",
+    "brand monitoring",
+    "citations",
+    "content"
+  ],
+  "logo": "assets/logo.png"
+}
