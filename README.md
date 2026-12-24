@@ -5,7 +5,8 @@ RankCaster measures how often AI assistants mention and cite your brand, and sho
 ## Set up
 
 1. Install the plugin.
-2. Cursor opens the RankCaster sign-in page. Sign in and approve access. No API key is needed.
+2. In Cursor settings, find `rankcaster` in the list of MCP servers and click **Connect**.
+3. Sign in to RankCaster in the browser and approve access. No API key is needed.
 
 You need a [RankCaster account](https://platform.rankcaster.ai/signup?utm_source=cursor_marketplace&utm_medium=directory&utm_campaign=mcp_listing).
 
