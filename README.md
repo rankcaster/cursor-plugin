@@ -20,4 +20,4 @@ You need a [RankCaster account](https://platform.rankcaster.ai/signup?utm_source
 
 The plugin sees only the workspaces you are a member of. Most tools only read data. Three tools change Content Map articles in your own projects: they save a draft, store the quality check result, and record the link of an article you published. Nothing is posted to external sites.
 
-[Documentation](https://docs.rankcaster.ai/integrations/mcp?utm_source=cursor_marketplace&utm_medium=directory&utm_campaign=mcp_listing) · [Privacy policy](https://rankcaster.ai/privacy) · support@rankcaster.ai
+[Documentation](https://docs.rankcaster.ai/integrations/mcp?utm_source=cursor_marketplace&utm_medium=directory&utm_campaign=mcp_listing) · [Privacy policy](https://rankcaster.ai/privacy) · [Terms](https://rankcaster.ai/terms) · support@rankcaster.ai
